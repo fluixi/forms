@@ -1,5 +1,12 @@
 # @fluixi/forms-valibot
 
+## 1.0.0-alpha.115
+
+### Patch Changes
+
+- Updated dependencies [d5203fa]
+  - @fluixi/forms-core@1.0.0-alpha.115
+
 ## 1.0.0-alpha.114
 
 ### Patch Changes
