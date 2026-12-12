@@ -1,5 +1,16 @@
 # @fluixi/forms
 
+## 1.0.0-alpha.116
+
+### Patch Changes
+
+- Updated dependencies [c02c19b]
+  - @fluixi/forms-core@1.0.0-alpha.116
+  - @fluixi/forms-devtools@1.0.0-alpha.116
+  - @fluixi/forms-framework@1.0.0-alpha.116
+  - @fluixi/forms-valibot@1.0.0-alpha.116
+  - @fluixi/forms-zod@1.0.0-alpha.116
+
 ## 1.0.0-alpha.115
 
 ### Patch Changes
