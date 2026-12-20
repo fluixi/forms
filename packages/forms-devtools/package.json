@@ -1,6 +1,6 @@
 {
   "name": "@fluixi/forms-devtools",
-  "version": "1.0.0-alpha.116",
+  "version": "1.0.0-alpha.117",
   "license": "MIT",
   "description": "Devtools inspector for @fluixi/forms-core.",
   "type": "module",
