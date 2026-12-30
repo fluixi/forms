@@ -1,5 +1,12 @@
 # @fluixi/forms-framework
 
+## 1.0.0-alpha.118
+
+### Patch Changes
+
+- Updated dependencies [c398e86]
+  - @fluixi/forms-core@1.0.0-alpha.118
+
 ## 1.0.0-alpha.117
 
 ### Patch Changes
