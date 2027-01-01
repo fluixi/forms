@@ -1,5 +1,11 @@
 # @fluixi/forms-core
 
+## 1.0.0-alpha.119
+
+### Patch Changes
+
+- 2d273c0: Forms core now builds and tests against `@fluixi/reactive` 1.0.0-alpha.123.
+
 ## 1.0.0-alpha.118
 
 ### Patch Changes
