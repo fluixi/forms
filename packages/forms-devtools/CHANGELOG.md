@@ -1,5 +1,12 @@
 # @fluixi/forms-devtools
 
+## 1.0.0-alpha.119
+
+### Patch Changes
+
+- Updated dependencies [2d273c0]
+  - @fluixi/forms-core@1.0.0-alpha.119
+
 ## 1.0.0-alpha.118
 
 ### Patch Changes
