@@ -39,8 +39,8 @@ importers:
   packages/forms-core:
     devDependencies:
       '@fluixi/reactive':
-        specifier: 1.0.0-alpha.122
-        version: 1.0.0-alpha.122
+        specifier: 1.0.0-alpha.123
+        version: 1.0.0-alpha.123
 
   packages/forms-devtools:
     dependencies:
@@ -49,8 +49,8 @@ importers:
         version: link:../forms-core
     devDependencies:
       '@fluixi/reactive':
-        specifier: 1.0.0-alpha.122
-        version: 1.0.0-alpha.122
+        specifier: 1.0.0-alpha.123
+        version: 1.0.0-alpha.123
 
   packages/forms-framework:
     dependencies:
@@ -269,8 +269,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fluixi/reactive@1.0.0-alpha.122':
-    resolution: {integrity: sha512-f3WoAVX232z+iTR5OMJldgqNqfnV9gJQPzze8L5IajYmHqpBuQOx68DgI+71nx7Chbhc9FIF3LNDIszYjxE8qw==}
+  '@fluixi/reactive@1.0.0-alpha.123':
+    resolution: {integrity: sha512-og00EdHjKOiW8STUQ8F3ybGpSh6SaRCOpOjWuTaIMFSq23jAlaE7sfdfUmR7IVcW2YDe8AVXA+u7MiuAYGhuQQ==}
 
   '@inquirer/external-editor@1.0.3':
     resolution: {integrity: sha512-RWbSrDiYmO4LbejWY7ttpxczuwQyZLBUyygsA9Nsv95hpzUWwnNTVQmAq3xuh7vNwCp07UTmE5i11XAEExx4RA==}
@@ -1153,7 +1153,7 @@ snapshots:
   '@esbuild/win32-x64@0.21.5':
     optional: true
 
-  '@fluixi/reactive@1.0.0-alpha.122':
+  '@fluixi/reactive@1.0.0-alpha.123':
     dependencies:
       '@utilsbi/object': 0.1.0
 
